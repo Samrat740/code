@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soft Computing Programs</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .file {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            padding: 15px 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px #00000015;
+        }
+
+        .file a {
+            background: #2563eb;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .file a:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Soft Computing Programs</h1>
+
+    <div class="container" id="fileList"></div>
+
+    <script>
+        const files = [
+            "ann.ipynb",
+            "backpropagation.ipynb",
+            "boston.ipynb",
+            "cnn.ipynb",
+            "cuckoo.ipynb",
+            "fuzzy.ipynb",
+            "geneticmax.ipynb",
+            "geneticmin.ipynb",
+            "houseprice.ipynb",
+            "mnist.ipynb",
+            "overall.ipynb",
+            "perceptron.ipynb",
+            "rbf.ipynb",
+            "som.ipynb"
+        ];
+
+        const container = document.getElementById("fileList");
+
+        files.forEach(file => {
+            container.innerHTML += `
+                <div class="file">
+                    <span>${file}</span>
+                    <a href="./${file}" download>Download</a>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>
